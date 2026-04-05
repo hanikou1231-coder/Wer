@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>我的第一個計數器</title>
+    
+    <!-- CSS：負責美化 -->
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding-top: 50px; }
+        #number { font-size: 64px; color: #2ecc71; }
+        button { 
+            padding: 10px 20px; font-size: 18px; cursor: pointer; 
+            background-color: #3498db; color: white; border: none; border-radius: 5px;
+        }
+        button:hover { background-color: #2980b9; }
+    </style>
+</head>
+<body>
+
+    <!-- HTML：負責結構 -->
+    <h1>簡單計數器</h1>
+    <div id="number">0</div>
+    <br>
+    <button onclick="addOne()">點我加 1</button>
+
+    <!-- JavaScript：負責邏輯 -->
+    <script>
+        let count = 0; // 設定起始數字
+        
+        function addOne() {
+            count = count + 1; // 數字加 1
+            document.getElementById("number").innerText = count; // 更新網頁上的數字
+        }
+    </script>
+
+</body>
+</html>
